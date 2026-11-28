@@ -22,6 +22,18 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '2026-11-29-underground-water-main-re-marking-aerial-ground-records',
+    title: '도로 공사 중 지워진 수도관 표시, 다시 어디에 그려야 할까요?',
+    description: '2025년 8월 PIX4D의 일리노이주 도로 공사 사례를 바탕으로 항공 지도와 노출 관로 지상 기록을 구분하고, 관로 위치 재표시에 필요한 자료 인계 조건을 살펴봅니다.',
+    thumbnail: '/images/blog/pix4d-illinois-road-utility-worksite-2026-11-29.webp',
+    date: '2026-11-29',
+    author: '박영진',
+    authorId: 'youngjin-park',
+    category: '프로젝트 사례',
+    tags: ['매설관로', '도로공사', '항공매핑', '지상3D기록', 'PIX4Dcatch', 'RTK', '수도관위치', '자료인계'],
+    readTime: '4분',
+  },
+  {
     id: '2026-11-28-roof-thermal-image-versus-leak-diagnosis',
     title: '지붕 열화상에서 밝게 보이는 곳, 바로 누수 지점일까요?',
     description: '2026년 11월 26일 DJI의 지붕 점검 장비 소개와 2023년 지붕 촬영 워크플로를 바탕으로 열 패턴의 해석 한계와 현장 재확인 자료를 살펴봅니다.',
