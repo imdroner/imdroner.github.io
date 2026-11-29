@@ -1,0 +1,29 @@
+## 드론 AI가 찾은 설비 이상, 곧바로 정비 요청해도 될까요?
+
+설비를 순찰하는 드론이 화면에서 대상을 찾아 표시해도, 그 표시만으로 고장이나 손상 여부가 확정되지는 않습니다. 고객에게 필요한 것은 **탐지 후보가 어느 설비의 어느 위치에서, 어떤 사진과 함께 발견됐는지** 확인하고 담당자가 재검토할 수 있는 기록입니다.
+
+[DJI Enterprise가 2026년 11월 5일 공개한 Matrice 5T 기능 설명](https://enterprise-insights.dji.com/blog/dji-matrice-5t-everything-you-need-to-know)은 기체 내 표적 탐지, 별도 모델 탑재, FlightHub 2의 클라우드 검색과 AI 순찰 경로를 소개합니다. 이는 제조사의 **제품 기능 설명**이지 특정 현장의 결함 검출률이나 자동 정비 성과를 검증한 사례는 아닙니다.
+
+![DJI Enterprise 원문에서 소개한 Matrice 5T의 현장 조명 및 순찰 장면](/images/blog/dji-matrice5t-ai-inspection-spotlight-2026-11-30.webp)
+출처: [DJI Enterprise Insights, “DJI Matrice 5T Drone: Everything You Need to Know”](https://enterprise-insights.dji.com/blog/dji-matrice-5t-everything-you-need-to-know), 2026년 11월 5일, 원문 ‘DJI Matrice 5T with spotlight on’ 이미지.
+
+## 기체 탐지와 클라우드 검색은 서로 다른 단계입니다
+
+DJI 설명에 따르면 Matrice 5T는 가시광·열화상 화면에서 차량, 선박 등의 표적 유형을 기체에서 탐지할 수 있습니다. 별도로 사용자가 개발한 YOLO 계열 모델을 탑재할 수 있고, FlightHub 2에서는 문자나 이미지로 대상을 찾는 클라우드 기반 탐지를 지원합니다. AI 순찰 경로는 지정 구역을 비행하며 탐지·정지·촬영·기록 같은 후속 동작을 연결하도록 소개됩니다.
+
+이 기능들을 설비 점검에 적용할 때는 **기본 탑재 탐지가 지원하는 표적**과 **별도 학습·배포가 필요한 설비 결함 모델**을 혼동하지 않아야 합니다. 예컨대 원문이 언급한 절연체 결함 모델은 고객이 개발해 올릴 수 있는 *가상 적용 예시*입니다. DJI가 해당 결함의 현장 검출 성능을 입증했다고 해석할 근거는 아닙니다. FlightHub 2 검색 결과 역시 원본 영상에 대한 검토를 대신하지 않습니다.
+
+## 탐지에서 정비 인계까지, 사람이 확인할 지점을 남깁니다
+
+송전선로·산업시설에 AI 순찰을 도입한다면 촬영 구간과 대상 설비의 식별자를 먼저 정하고, 후보마다 원본 사진·촬영 시각·위치·적용 모델의 버전과 판정 근거를 연결하는 편이 좋습니다. 그다음 담당자가 오탐과 누락 가능성을 검토하고, 필요한 곳만 근접 재촬영이나 지상 점검으로 넘겨야 합니다. 이 절차는 DJI의 검증된 자동 결함 진단 성과가 아니라 **현장 적용을 위해 제안하는 자료 검수 기준**입니다.
+
+![DJI Enterprise 원문의 Matrice 5T 송전선로 점검 이미지](/images/blog/dji-matrice5t-powerline-ai-inspection-2026-11-30.webp)
+출처: [DJI Enterprise Insights, “DJI Matrice 5T Drone: Everything You Need to Know”](https://enterprise-insights.dji.com/blog/dji-matrice-5t-everything-you-need-to-know), 2026년 11월 5일, 원문 ‘DJI Matrice 5T powerline inspection’ 이미지.
+
+드론 카메라의 가시광·열화상 정보는 판독 조건도 다릅니다. 제조사는 같은 장비에서 두 화면을 함께 볼 수 있다고 설명하지만, 화면에서 보이는 열 패턴이나 객체 표식이 설비의 실제 고장 원인을 자동으로 확정하지는 않습니다. 현장별 촬영 거리, 가림, 조도, 열 반사 및 온도 조건에 따라 **모델의 오탐·미탐을 별도로 시험**하고, 정비 결정에는 해당 설비의 검사 기준과 담당자의 확인을 적용해야 합니다.
+
+아이엠드론은 고객의 점검 목적에 맞춰 순찰 구역, 촬영 자료와 설비 식별 기준을 설계하고, AI가 표시한 후보를 사람이 검토할 수 있는 형태로 인계하는 데 집중합니다. 자동 탐지는 검토 대상을 좁히는 도구입니다. **정비 요청까지 이어지는 근거와 책임 범위**는 현장 시험 및 점검 체계 안에서 결정해야 합니다.
+
+## 참고한 공식 자료
+
+- DJI Enterprise Insights, [“DJI Matrice 5T Drone: Everything You Need to Know - Night, Rain, and No-Signal Performance”](https://enterprise-insights.dji.com/blog/dji-matrice-5t-everything-you-need-to-know), 2026년 11월 5일. 기체 내 표적 탐지, 사용자 모델 배포, FlightHub 2 검색·AI 순찰 기능 및 본문 이미지 출처.

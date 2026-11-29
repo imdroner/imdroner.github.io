@@ -22,6 +22,18 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '2026-11-30-drone-edge-ai-inspection-verification',
+    title: '드론 AI가 찾은 설비 이상, 곧바로 정비 요청해도 될까요?',
+    description: '2026년 11월 5일 DJI Enterprise의 Matrice 5T 기능 설명을 바탕으로 기체 탐지와 클라우드 검색을 구분하고, 설비 점검 후보를 사람이 검토해 정비팀에 인계하는 기준을 살펴봅니다.',
+    thumbnail: '/images/blog/dji-matrice5t-ai-inspection-spotlight-2026-11-30.webp',
+    date: '2026-11-30',
+    author: '박영진',
+    authorId: 'youngjin-park',
+    category: '드론 기술',
+    tags: ['산업시설점검', '드론AI탐지', 'Matrice5T', 'FlightHub2', '송전선로점검', '결함후보검수', '정비자료인계'],
+    readTime: '4분',
+  },
+  {
     id: '2026-11-29-underground-water-main-re-marking-aerial-ground-records',
     title: '도로 공사 중 지워진 수도관 표시, 다시 어디에 그려야 할까요?',
     description: '2025년 8월 PIX4D의 일리노이주 도로 공사 사례를 바탕으로 항공 지도와 노출 관로 지상 기록을 구분하고, 관로 위치 재표시에 필요한 자료 인계 조건을 살펴봅니다.',
