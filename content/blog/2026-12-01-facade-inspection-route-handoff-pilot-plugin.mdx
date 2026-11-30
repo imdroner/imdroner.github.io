@@ -1,0 +1,28 @@
+## 외벽 점검 경로, 현장 조종기에서 다시 찾을 수 있나요?
+
+건물 외벽을 반복 점검할 때는 사진을 많이 찍는 것만큼 **어느 면을 어떤 경로로 촬영했고, 빠진 구간이 어디인지** 이어서 확인할 수 있어야 합니다. 사무실에서 만든 점검 계획이 현장 조종기와 분리돼 있으면 경로 파일을 다시 옮기거나 진행 상황을 별도로 대조해야 합니다.
+
+[DJI Enterprise가 2026년 11월 30일자로 게시한 Pilot Plugin 소개](https://enterprise-insights.dji.com/blog/dji-pilot-plugin-reuse-proven-flight-capabilities)는 외벽 점검용 WallGuardian 사례를 통해, 점검 업무 화면과 DJI Pilot 2의 비행 기능을 연결하는 방식을 설명합니다. 이 글은 제조사의 **제품·시나리오 설명**을 바탕으로 한 적용 검토이며, 특정 건물의 점검 성과나 국내 현장 실증 결과를 뜻하지 않습니다.
+
+![DJI Enterprise Pilot Plugin 소개 원문의 업무 화면 배너](/images/blog/dji-pilot-plugin-enterprise-workflow-2026-12-01.webp)
+출처: [DJI Enterprise Insights, “DJI Pilot Plugin: Reuse Proven Flight Capabilities”](https://enterprise-insights.dji.com/blog/dji-pilot-plugin-reuse-proven-flight-capabilities), 원문 대표 이미지, 본문 표기 2026년 11월 30일.
+
+## 점검 업무와 비행 실행을 구분해 연결합니다
+
+DJI 설명에서 Pilot은 비행·영상·지도 등 기본 기능을 담당하고, 플러그인은 프로젝트·건물 정보와 작업 흐름을 더합니다. WallGuardian 예시는 프로젝트의 경로를 Pilot의 경로 라이브러리로 넘기고, 조종자가 조종기에서 확인한 뒤 비행하도록 구성됩니다. 지도에 건물과 3D 모델을 표시하고 작업 진행 상황을 확인하는 기능도 소개합니다. **경로 인계와 화면상 진척 확인**이지, 외벽의 모든 부위가 실제로 촬영·판독됐다는 자동 보증은 아닙니다.
+
+![DJI Enterprise 원문의 WallGuardian 외벽 점검 시연 영상 대표 프레임](/images/blog/dji-pilot-plugin-wallguardian-video-still-2026-12-01.webp)
+출처: [DJI Enterprise Insights, “DJI Pilot Plugin: Reuse Proven Flight Capabilities”](https://enterprise-insights.dji.com/blog/dji-pilot-plugin-reuse-proven-flight-capabilities), WallGuardian 시연 영상의 원문 제공 대표 프레임, 본문 표기 2026년 11월 30일.
+
+플러그인은 독립적인 비행 앱과도 다릅니다. [DJI 개발자 문서](https://developer.dji.com/doc/mobile-sdk-tutorial/en/Open-Pilot/basic-introduction/overview.html)는 기존 Pilot 작업 흐름에 산업별 기능을 덧붙일 때 플러그인이 적합하지만, 비행 앱 전체의 경험을 바꿔야 한다면 별도 MSDK 앱을 검토하라고 안내합니다. 따라서 기존 설비 관리 시스템과 조종기 화면을 연동하려면, 먼저 필요한 업무 정보와 Pilot에서 실제로 열어줄 수 있는 기능 범위를 확인해야 합니다.
+
+## 점검 결과까지 이어지려면 확인할 것
+
+외벽 점검 계획을 현장 자료로 전환할 때는 건물·입면·층 또는 구역의 식별 체계를 먼저 맞추고, 계획 경로와 실제 비행 기록, 원본 사진을 같은 구역에 연결하는 방식이 유용합니다. 유리 반사나 돌출부, 가려진 면처럼 비행 경로만으로 촬영 품질을 판단하기 어려운 구간은 사진을 검토하고 재촬영 대상을 표시해야 합니다. 이 항목들은 DJI가 성과를 입증한 자동 판독 기능이 아니라 **고객 현장에 적용할 때 필요한 검수 기준**입니다.
+
+아이엠드론은 건물 외벽과 시설물의 점검 목적에 맞춰 촬영 구역과 경로, 자료 식별·인계 방식을 함께 설계합니다. 플러그인 연동이 필요한 경우에도 조종기에서 경로가 보이는지에 그치지 않고, 실제 촬영 범위와 사진 품질을 확인해 점검 담당자가 다음 조치를 판단할 수 있도록 돕겠습니다.
+
+## 참고한 공식 자료
+
+- DJI Enterprise Insights, [“DJI Pilot Plugin: Reuse Proven Flight Capabilities”](https://enterprise-insights.dji.com/blog/dji-pilot-plugin-reuse-proven-flight-capabilities), 본문 표기 2026년 11월 30일. Pilot Plugin과 WallGuardian 외벽 점검 시나리오, 본문 이미지·영상 대표 프레임 출처. 수집 보고서에는 추출 메타데이터의 11월 27일 표기와 본문 날짜의 불일치가 기록돼 있어, 여기서는 원문 본문 날짜를 기준으로 기재했습니다.
+- DJI Developer, [“DJI Pilot Plugin — Overview”](https://developer.dji.com/doc/mobile-sdk-tutorial/en/Open-Pilot/basic-introduction/overview.html), 확인일 2026년 12월 1일. Pilot과 플러그인의 역할 및 독립 앱 선택 기준.

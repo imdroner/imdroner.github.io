@@ -22,6 +22,18 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '2026-12-01-facade-inspection-route-handoff-pilot-plugin',
+    title: '외벽 점검 경로, 현장 조종기에서 다시 찾을 수 있나요?',
+    description: '2026년 11월 30일 DJI Enterprise의 Pilot Plugin 외벽 점검 시나리오를 바탕으로, 경로 인계와 실제 촬영 범위 검증을 구분하고 점검 자료 연결 기준을 살펴봅니다.',
+    thumbnail: '/images/blog/dji-pilot-plugin-enterprise-workflow-2026-12-01.webp',
+    date: '2026-12-01',
+    author: '박영진',
+    authorId: 'youngjin-park',
+    category: '드론 기술',
+    tags: ['외벽점검', '시설물점검', 'DJIPilotPlugin', '비행경로인계', '촬영범위검수', '점검자료관리'],
+    readTime: '4분',
+  },
+  {
     id: '2026-11-30-drone-edge-ai-inspection-verification',
     title: '드론 AI가 찾은 설비 이상, 곧바로 정비 요청해도 될까요?',
     description: '2026년 11월 5일 DJI Enterprise의 Matrice 5T 기능 설명을 바탕으로 기체 탐지와 클라우드 검색을 구분하고, 설비 점검 후보를 사람이 검토해 정비팀에 인계하는 기준을 살펴봅니다.',
