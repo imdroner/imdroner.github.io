@@ -22,6 +22,18 @@ export const blogCategories = [
 
 export const blogPosts: BlogPost[] = [
   {
+    id: '2026-12-02-remote-construction-review-visit-boundary',
+    title: '공사 현장에 가지 않고 확인할 수 있는 것과 직접 확인해야 하는 것',
+    description: '2026년 11월 30일 DroneDeploy 자료를 바탕으로 항공 지도·실내 360도 기록의 원격 검토 범위와 직접 현장 검사가 필요한 항목을 구분합니다.',
+    thumbnail: '/images/blog/dronedeploy-remote-monitoring-two-dates-2026-12-02.webp',
+    date: '2026-12-02',
+    author: '박영진',
+    authorId: 'youngjin-park',
+    category: '산업 동향',
+    tags: ['건설현장모니터링', '원격공정검토', '드론항공지도', '실내360도기록', '현장검사', 'DroneDeploy'],
+    readTime: '4분',
+  },
+  {
     id: '2026-12-01-facade-inspection-route-handoff-pilot-plugin',
     title: '외벽 점검 경로, 현장 조종기에서 다시 찾을 수 있나요?',
     description: '2026년 11월 30일 DJI Enterprise의 Pilot Plugin 외벽 점검 시나리오를 바탕으로, 경로 인계와 실제 촬영 범위 검증을 구분하고 점검 자료 연결 기준을 살펴봅니다.',
